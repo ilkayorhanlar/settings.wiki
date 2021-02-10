@@ -1,6 +1,6 @@
 Welcome to the settings wiki!
 
-*[İYS GÜNLÜK RAPOR ALIMI](#i%CC%87ys-gunluk-rapor-alimi)
+*[IYS GÜNLÜK RAPOR ALIMI](#İ%CC%87ys-gunluk-rapor-alimi)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tortor justo, eleifend elementum scelerisque accumsan, molestie vitae velit. Nunc non consequat mi. Quisque porttitor urna et dui elementum pellentesque. Maecenas condimentum egestas felis, nec aliquet eros. Curabitur mollis fringilla erat, vel rutrum odio eleifend et. In hac habitasse platea dictumst. Nunc porttitor nibh risus, in suscipit mi sollicitudin vel.
 
@@ -13,7 +13,7 @@ Etiam non dictum massa, ullamcorper vehicula lectus. Vivamus malesuada sem nec h
 Quisque non suscipit felis. Integer luctus molestie velit id faucibus. Fusce id nisi volutpat, volutpat nulla at, mollis arcu. Aenean leo dolor, hendrerit eget elit nec, facilisis vestibulum eros. Phasellus vehicula tempor nibh et viverra. Aenean pellentesque consectetur leo non rhoncus. Nullam auctor mi et ligula bibendum pulvinar.
 
 ----
-**İYS GUNLUK RAPOR ALIMI**
+**IYS GUNLUK RAPOR ALIMI**
 ----
 
 TEST
