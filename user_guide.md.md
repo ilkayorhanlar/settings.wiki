@@ -1,6 +1,6 @@
 Welcome to the settings wiki!
 
-*[IYS GÜNLÜK RAPOR ALIMI](#İ%CC%87ys-g%C3%BCnl%C3%BCk-rapor-alimi)
+*[IYS GÜNLÜK RAPOR ALIMI](#i%CC%87ys-g%C3%BCnl%C3%BCk-rapor-alimi)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tortor justo, eleifend elementum scelerisque accumsan, molestie vitae velit. Nunc non consequat mi. Quisque porttitor urna et dui elementum pellentesque. Maecenas condimentum egestas felis, nec aliquet eros. Curabitur mollis fringilla erat, vel rutrum odio eleifend et. In hac habitasse platea dictumst. Nunc porttitor nibh risus, in suscipit mi sollicitudin vel.
 
